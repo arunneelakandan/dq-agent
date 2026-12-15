@@ -46,7 +46,7 @@ def check_allowed_values(file_name: str, column: str, allowed: list[str]) -> dic
 
 root_agent = Agent(
     name="data_quality_agent",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash-lite",
     description="Audits CSV datasets for data-quality problems and explains them plainly.",
     instruction=(
         "You are a data-quality analyst. When given a dataset name, first call "
